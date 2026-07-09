@@ -1,0 +1,16 @@
+C:\Users\OzlemNET\Desktop\yazılım\ornekdegiskenler\ornekdegiskenler\bin\Debug\net10.0-windows\ornekdegiskenler.exe
+C:\Users\OzlemNET\Desktop\yazılım\ornekdegiskenler\ornekdegiskenler\bin\Debug\net10.0-windows\ornekdegiskenler.deps.json
+C:\Users\OzlemNET\Desktop\yazılım\ornekdegiskenler\ornekdegiskenler\bin\Debug\net10.0-windows\ornekdegiskenler.runtimeconfig.json
+C:\Users\OzlemNET\Desktop\yazılım\ornekdegiskenler\ornekdegiskenler\bin\Debug\net10.0-windows\ornekdegiskenler.dll
+C:\Users\OzlemNET\Desktop\yazılım\ornekdegiskenler\ornekdegiskenler\bin\Debug\net10.0-windows\ornekdegiskenler.pdb
+C:\Users\OzlemNET\Desktop\yazılım\ornekdegiskenler\ornekdegiskenler\obj\Debug\net10.0-windows\ornekdegiskenler.Form1.resources
+C:\Users\OzlemNET\Desktop\yazılım\ornekdegiskenler\ornekdegiskenler\obj\Debug\net10.0-windows\ornekdegiskenler.csproj.GenerateResource.cache
+C:\Users\OzlemNET\Desktop\yazılım\ornekdegiskenler\ornekdegiskenler\obj\Debug\net10.0-windows\ornekdegiskenler.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\OzlemNET\Desktop\yazılım\ornekdegiskenler\ornekdegiskenler\obj\Debug\net10.0-windows\ornekdegiskenler.AssemblyInfoInputs.cache
+C:\Users\OzlemNET\Desktop\yazılım\ornekdegiskenler\ornekdegiskenler\obj\Debug\net10.0-windows\ornekdegiskenler.AssemblyInfo.cs
+C:\Users\OzlemNET\Desktop\yazılım\ornekdegiskenler\ornekdegiskenler\obj\Debug\net10.0-windows\ornekdegiskenler.csproj.CoreCompileInputs.cache
+C:\Users\OzlemNET\Desktop\yazılım\ornekdegiskenler\ornekdegiskenler\obj\Debug\net10.0-windows\ornekdegiskenler.dll
+C:\Users\OzlemNET\Desktop\yazılım\ornekdegiskenler\ornekdegiskenler\obj\Debug\net10.0-windows\refint\ornekdegiskenler.dll
+C:\Users\OzlemNET\Desktop\yazılım\ornekdegiskenler\ornekdegiskenler\obj\Debug\net10.0-windows\ornekdegiskenler.pdb
+C:\Users\OzlemNET\Desktop\yazılım\ornekdegiskenler\ornekdegiskenler\obj\Debug\net10.0-windows\ornekdegiskenler.genruntimeconfig.cache
+C:\Users\OzlemNET\Desktop\yazılım\ornekdegiskenler\ornekdegiskenler\obj\Debug\net10.0-windows\ref\ornekdegiskenler.dll
