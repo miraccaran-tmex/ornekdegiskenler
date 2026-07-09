@@ -117,7 +117,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.Khaki;
+            BackColor = Color.Orange;
             ClientSize = new Size(800, 450);
             Controls.Add(label4);
             Controls.Add(label3);
