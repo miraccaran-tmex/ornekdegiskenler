@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ornekdegiskenler")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+067a23b19bf4de980fadf55147ef3c5ad721b444")]
 [assembly: System.Reflection.AssemblyProductAttribute("ornekdegiskenler")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ornekdegiskenler")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

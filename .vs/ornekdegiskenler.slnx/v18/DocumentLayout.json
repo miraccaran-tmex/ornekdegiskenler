@@ -5,14 +5,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{E1594DC6-28BF-0127-E9A2-D0CA3E569DA8}|ornekdegiskenler\\ornekdegiskenler.csproj|c:\\users\\ozlemnet\\desktop\\yaz\u0131l\u0131m\\ornekdegiskenler\\ornekdegiskenler\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{E1594DC6-28BF-0127-E9A2-D0CA3E569DA8}|ornekdegiskenler\\ornekdegiskenler.csproj|solutionrelative:ornekdegiskenler\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C2DB8E1D-516E-4C9F-A652-854FDDF09ECD}|ornekdegiskenler\\ornekdegiskenler.csproj|C:\\Users\\OzlemNET\\Desktop\\yaz\u0131l\u0131m\\ornekdegiskenler\\ornekdegiskenler\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{C2DB8E1D-516E-4C9F-A652-854FDDF09ECD}|ornekdegiskenler\\ornekdegiskenler.csproj|solutionrelative:ornekdegiskenler\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E1594DC6-28BF-0127-E9A2-D0CA3E569DA8}|ornekdegiskenler\\ornekdegiskenler.csproj|c:\\users\\ozlemnet\\desktop\\yaz\u0131l\u0131m\\ornekdegiskenler\\ornekdegiskenler\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E1594DC6-28BF-0127-E9A2-D0CA3E569DA8}|ornekdegiskenler\\ornekdegiskenler.csproj|solutionrelative:ornekdegiskenler\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +14,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -33,10 +25,6 @@
               "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
-            },
-            {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Form1.cs [Tasar\u0131m]",
@@ -45,32 +33,8 @@
               "ToolTip": "C:\\Users\\OzlemNET\\Desktop\\yaz\u0131l\u0131m\\ornekdegiskenler\\ornekdegiskenler\\Form1.cs [Tasar\u0131m]",
               "RelativeToolTip": "ornekdegiskenler\\Form1.cs [Tasar\u0131m]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-08T13:45:48.463Z",
+              "WhenOpened": "2026-07-09T06:54:38.24Z",
               "EditorCaption": " [Tasar\u0131m]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\OzlemNET\\Desktop\\yaz\u0131l\u0131m\\ornekdegiskenler\\ornekdegiskenler\\Form1.cs",
-              "RelativeDocumentMoniker": "ornekdegiskenler\\Form1.cs",
-              "ToolTip": "C:\\Users\\OzlemNET\\Desktop\\yaz\u0131l\u0131m\\ornekdegiskenler\\ornekdegiskenler\\Form1.cs",
-              "RelativeToolTip": "ornekdegiskenler\\Form1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-26T21:16:26.707Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Form1.cs [Tasar\u0131m]",
-              "DocumentMoniker": "C:\\Users\\OzlemNET\\Desktop\\yaz\u0131l\u0131m\\ornekdegiskenler\\ornekdegiskenler\\Form1.cs",
-              "RelativeDocumentMoniker": "ornekdegiskenler\\Form1.cs",
-              "ToolTip": "C:\\Users\\OzlemNET\\Desktop\\yaz\u0131l\u0131m\\ornekdegiskenler\\ornekdegiskenler\\Form1.cs [Tasar\u0131m]",
-              "RelativeToolTip": "ornekdegiskenler\\Form1.cs [Tasar\u0131m]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-26T21:13:31.098Z"
             }
           ]
         }
